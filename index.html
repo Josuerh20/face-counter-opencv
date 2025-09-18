@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Análisis Facial</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-black shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">
+      <img src="assets/img/logo.png" width="40" class="d-inline-block align-text-top me-2">
+      Sistema de Análisis Facial
+    </a>
+  </div>
+</nav>
+
+<!-- Contenido principal -->
+<div class="container my-5 text-center fade-in">
+  <h2 class="section-title">Detección de Movimientos Faciales</h2>
+
+  <!-- Vistas de cámara -->
+  <div class="d-flex justify-content-center flex-wrap gap-4 mb-5">
+    <video id="video" autoplay muted class="video-view rounded shadow"></video>
+    <canvas id="canvas" class="video-view rounded shadow"></canvas>
+  </div>
+
+  <!-- Contadores -->
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="counter-box">
+        Parpadeo <br><span id="eyeCount">0</span>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="counter-box">
+        Levantamiento Cejas<br><span id="browCount">0</span>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="counter-box">
+        Apertura de Boca<br><span id="mouthCount">0</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-black text-white text-center py-3 mt-5">
+  <p class="mb-0">Proyecto académico · José Ramírez Hernández · 2025</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+<script src="assets/js/faceMesh.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

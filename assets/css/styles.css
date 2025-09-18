@@ -1,0 +1,80 @@
+/* Fondo degradado elegante */
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c, #2a2a2a);
+  font-family: 'Poppins', sans-serif;
+  color: #f5f5f5;
+  min-height: 100vh;
+  margin: 0;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Navbar */
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+/* Título con efecto metálico */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  color: #e0e0e0; /* fallback */
+  background: linear-gradient(45deg, #ffffff, #bfbfbf);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+
+/* Video y Canvas con mismo tamaño */
+.video-view {
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 4 / 3;
+  border: 2px solid #333;
+  box-shadow: 0 0 25px rgba(0,0,0,0.7);
+}
+
+/* Contadores con efecto glassmorphism */
+.counter-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f5f5f5;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* Números destacados */
+.counter-box span {
+  display: block;
+  margin-top: 10px;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff6666;
+}
+
+.counter-box:hover {
+  transform: scale(1.08);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
